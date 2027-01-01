@@ -2,7 +2,7 @@
 
 **Self-correcting memory in Verilog RTL** · Collaborative project
 
-[Portfolio case study](https://babitha-bommareddy-portfolio.vercel.app/projects/siliconshield.html) · [RTL](rtl/) · [Testbenches](tb/) · [Vivado gallery](docs/screenshots/) · [Verification plan](docs/VERIFICATION.md)
+[Verification runs](https://github.com/Babithaaredddy/silicon-sheild/actions/workflows/verify.yml) · [Portfolio case study](https://babitha-bommareddy-portfolio.vercel.app/projects/siliconshield.html) · [RTL](rtl/) · [Testbenches](tb/) · [Vivado gallery](docs/screenshots/) · [Verification plan](docs/VERIFICATION.md)
 
 SiliconShield protects 16 bytes of memory against bit flips. It repairs a single flipped bit as the word is read, then stores the repair so the next read is clean. When two bits flip, the circuit flags the byte as unusable and leaves the stored word unchanged.
 
@@ -59,7 +59,7 @@ For each of 256 byte values, the [self-checking SystemVerilog bench](tb/tb_silic
 | One flipped bit | Correct and flag | 3,328 / 3,328 |
 | Two flipped bits | Reject and flag | 19,968 / 19,968 |
 
-The [Icarus regression](results/rtl_verification.txt) recorded 2,979 memory reads, 1,488 writes and 1,456 injections. The independent [Python model](model/reference_model.py) also checked 208 scrub cases and 1,248 double-error persistence cases across all 16 addresses. [Model results](results/reference_results.json) · [Original CI run](https://github.com/Anish22-vs/siliconshield-/actions/runs/52573076565)
+The [Icarus regression](results/rtl_verification.txt) recorded 2,979 memory reads, 1,488 writes and 1,456 injections. The independent [Python model](model/reference_model.py) also checked 208 scrub cases and 1,248 double-error persistence cases across all 16 addresses. [Model results](results/reference_results.json) · [Passing RTL regression and waveform demo](https://github.com/Babithaaredddy/silicon-sheild/actions/runs/53163715535)
 
 ![Vivado XSIM self-checking testbench reporting ALL TESTS PASSED](docs/screenshots/03-exhaustive-simulation.webp)
 
