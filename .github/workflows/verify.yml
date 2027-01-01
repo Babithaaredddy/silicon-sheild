@@ -1,0 +1,25 @@
+name: RTL verification
+on:
+  push:
+  pull_request:
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - name: Run mathematical reference
+        run: python3 model/reference_model.py
+      - name: Install Icarus Verilog
+        run: sudo apt-get update && sudo apt-get install -y iverilog
+      - name: Run exhaustive SystemVerilog testbench
+        run: bash scripts/run_iverilog.sh
+      - name: Run short RTL waveform demo
+        run: |
+          bash scripts/run_demo_iverilog.sh
+          echo 'BEGIN_VCD'
+          cat results/demo.vcd
+          echo 'END_VCD'

@@ -1,0 +1,12 @@
+RTL Implementation of a Self-Correcting Memory System - GitHub Actions / Icarus Verilog 12.0
+Source commit: 6d5ce9f559e422fae3f910d9502ab92420e22fd2
+Evidence: https://github.com/Anish22-vs/siliconshield-/actions/runs/52573076565
+Job verify: SUCCESS
+
+Simulator output (verbatim):
+CORE: clean=256 single corrected=3328 double detected=19968
+MEMORY: helper reads=2979 writes=1488 injected faults=1456
+ALL TESTS PASSED
+tb/tb_siliconshield.sv:222: $finish called at 83106000 (1ps)
+
+Actual RTL simulation, not Vivado or physical board results.

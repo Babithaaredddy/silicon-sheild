@@ -1,0 +1,141 @@
+$date
+	Tue Dec 29 17:19:23 2026
+$end
+$version
+	Icarus Verilog
+$end
+$timescale
+	1ps
+$end
+$scope module tb_demo $end
+$var wire 4 ! syndrome [3:0] $end
+$var wire 1 " single_error $end
+$var wire 1 # read_valid $end
+$var wire 8 $ read_data [7:0] $end
+$var wire 1 % double_error $end
+$var reg 4 & addr [3:0] $end
+$var reg 1 ' clk $end
+$var reg 13 ( fault_mask [12:0] $end
+$var reg 1 ) inject_en $end
+$var reg 1 * read_en $end
+$var reg 1 + rst $end
+$var reg 8 , write_data [7:0] $end
+$var reg 1 - write_en $end
+$upscope $end
+$enddefinitions $end
+$comment Show the parameter values. $end
+$dumpall
+$end
+#0
+$dumpvars
+0-
+b10100101 ,
+1+
+0*
+0)
+b0 (
+0'
+b11 &
+x%
+bx $
+x#
+x"
+bx !
+$end
+#5000
+b0 !
+0%
+0"
+0#
+b0 $
+1'
+#10000
+0'
+#15000
+1'
+#20000
+0+
+0'
+#25000
+1'
+#30000
+1-
+0'
+#35000
+1'
+#40000
+1*
+0-
+0'
+#45000
+1#
+b10100101 $
+1'
+#50000
+b100 (
+1)
+0*
+0'
+#55000
+0#
+1'
+#60000
+b0 (
+0)
+1*
+0'
+#65000
+b11 !
+1"
+1#
+1'
+#70000
+0'
+#75000
+b0 !
+0"
+1#
+1'
+#80000
+b10100 (
+1)
+0*
+0'
+#85000
+0#
+1'
+#90000
+b0 (
+0)
+1*
+0'
+#95000
+b110 !
+1%
+1#
+b0 $
+1'
+#100000
+0*
+1-
+0'
+#105000
+b0 !
+0%
+0#
+1'
+#110000
+1*
+0-
+0'
+#115000
+1#
+b10100101 $
+1'
+#120000
+0*
+0'
+#125000
+0#
+1'
+#126000

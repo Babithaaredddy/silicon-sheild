@@ -1,0 +1,13 @@
+Icarus Verilog 12.0 - actual CI simulation output
+Source commit: 0a1030772afed031deabcdf5f93e30a1b399fbce
+Run: https://github.com/Anish22-vs/siliconshield-/actions/runs/52573312927
+Times in picoseconds (1 ps precision)
+
+CORE: clean=256 single corrected=3328 double detected=19968
+MEMORY: helper reads=2979 writes=1488 injected faults=1456
+ALL TESTS PASSED
+t=46000 data=a5 corrected=0 uncorrectable=0 syndrome= 0
+t=66000 data=a5 corrected=1 uncorrectable=0 syndrome= 3
+t=76000 data=a5 corrected=0 uncorrectable=0 syndrome= 0
+t=96000 data=00 corrected=0 uncorrectable=1 syndrome= 6
+t=116000 data=a5 corrected=0 uncorrectable=0 syndrome= 0

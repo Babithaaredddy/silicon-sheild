@@ -1,0 +1,15 @@
+{
+  "scope": "Python mathematical and transaction-level reference model only",
+  "data_width_bits": 8,
+  "codeword_width_bits": 13,
+  "minimum_hamming_distance": 4,
+  "clean_cases": 256,
+  "single_bit_fault_cases_corrected": 3328,
+  "double_bit_fault_cases_detected": 19968,
+  "total_exhaustive_codeword_cases": 23552,
+  "memory_single_fault_scrub_cases": 208,
+  "memory_double_fault_persistence_cases": 1248,
+  "status": "PASS",
+  "rtl_simulation": "NOT EXECUTED BY THIS MODEL; see separate RTL evidence",
+  "synthesis": "NOT EXECUTED BY THIS MODEL; see separate tool evidence"
+}
