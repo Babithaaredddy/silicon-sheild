@@ -1,0 +1,12 @@
+build/
+*.jou
+*.log
+*.vcd
+*.wdb
+*.vvp
+.Xil/
+__pycache__/
+
+# Keep the measured reference-model log.
+!results/reference_run.log
+!results/demo.vcd
